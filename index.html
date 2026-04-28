@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- 网页语言：中文 -->
+<html lang="zh-CN">
+<head>
+    <!-- 编码：防止乱码 -->
+    <meta charset="UTF-8">
+    <!-- 适配手机 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 网页标题 -->
+    <title>我的第一个网页</title>
+    <style>
+        /* ===== CSS 样式部分 ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "宋体", sans-serif;
+        }
+
+        /* 导航栏 */
+        .nav {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* 导航菜单 */
+        .nav-menu a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        /* 横幅 */
+        .banner {
+            height: 300px;
+            background: #3498db;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        /* 按钮样式 */
+        .btn {
+            margin-top: 20px;
+            padding: 10px 25px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* 内容区 */
+        .content {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.7;
+        }
+
+        /* 底部 */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 1. 导航栏 -->
+    <div class="nav">
+        <div class="logo">❤非诚勿扰❤</div>
+        <div class="nav-menu">
+            <a href="#">Second</a>
+            <a href="b.html">下一位女嘉宾</a>
+<audio autoplay controls muted preload="auto" src=a.mp3>
+                 </div>
+    </div>
+
+    <!-- 2. 横幅 -->
+    <div class="banner">
+        <h1>第二位心动女嘉宾</h1>
+        <p>INFJ：梁秦瑜</p>
+        <button class="btn" id="myBtn">♥</button>
+    </div>
+
+    <!-- 3. 内容区 -->
+    <div class="content">
+        <h2>自我介绍这一块</h2>
+        <p>1. 一点点文艺因子﻿
+音乐细胞为0 但不妨碍我喜欢音乐🎵</p>
+<img src="a.jpg"></img>
+        <p>2.喜欢拍照 记录生活瞬间  </p>
+<img src="b.jpg"></img>
+<img src="c.jpg"></img>
+        <p>3.中国非官方证明美食博主</p>
+<img src="d.jpg"></img>
+        <p>4. internet冲浪达人﻿</p>
+        <p>5.喜欢朋友 但有一点慢热
+﻿108种社交技巧 我只会一种 就是真诚<p>
+<img src="e.jpg"></img>
+        <p>6.以上只是我1％的自我介绍 正在完善自我 未完待续 <p>
+       </div>
+
+    <!-- 4. 底部 -->
+    <div class="footer">
+        © 2025 我的网页 版权所有
+    </div>
+
+    <script>
+        // ===== JS 交互：点击按钮弹出提示 =====
+        const btn = document.getElementById('myBtn');
+        btn.onclick = function () {
+            alert('爆灯！琦王人气票加一');
+        }
+    </script>
+</body>
+</html>
